@@ -1,0 +1,31 @@
+[project]
+name = "harness-lab"
+version = "0.1.0"
+description = "One harness tree, adapters for Claude Code, GitHub Copilot, Goose and OpenCode, a readable harness on the Anthropic Python SDK, and a benchmark that measures every change."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["anthropic>=2.25,<3"]
+
+[project.optional-dependencies]
+aws = ["anthropic[aws]>=2.25,<3"]
+bedrock = ["anthropic[bedrock]>=2.25,<3"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+# Not a distributable package: `uv run` installs the dependencies and runs the modules from the
+# repository root (python -m sdk_harness, python -m bench).
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+python_files = ["test_*.py"]
+# bench/tasks/*/ holds test files that belong to the benchmark tasks, not to this repository.
+norecursedirs = ["bench/tasks", ".git", ".venv", "dist"]
+
+[tool.ruff]
+line-length = 160
+target-version = "py311"
+extend-exclude = ["bench/tasks"]

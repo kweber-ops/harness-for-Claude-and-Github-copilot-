@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 .agents/plugins/harness-guard/scripts/guard.py --harness copilot",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

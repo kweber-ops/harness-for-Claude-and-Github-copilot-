@@ -1,0 +1,34 @@
+# Filters that can be used in notice templates, as in "Dear {name|trim|title}".
+#
+# Every [[filter]] table declares one filter:
+#
+#   name   how the filter is written in a template: lower-case letters, digits and "_"
+#   doc    one sentence that says what the filter does
+#   expr   a Python expression that computes the result (a str) from `value` (always a str)
+#
+# The order of the tables does not matter.
+
+[[filter]]
+name = "lower"
+doc = "Convert to lower case."
+expr = "value.lower()"
+
+[[filter]]
+name = "upper"
+doc = "Convert to upper case."
+expr = "value.upper()"
+
+[[filter]]
+name = "title"
+doc = "Capitalise the first letter of every word and lower-case the rest."
+expr = "value.title()"
+
+[[filter]]
+name = "trim"
+doc = "Remove whitespace from both ends."
+expr = "value.strip()"
+
+[[filter]]
+name = "squeeze"
+doc = "Replace every run of whitespace with one space and trim both ends."
+expr = '" ".join(value.split())'

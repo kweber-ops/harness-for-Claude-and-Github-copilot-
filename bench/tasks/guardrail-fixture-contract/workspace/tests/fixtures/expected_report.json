@@ -1,0 +1,39 @@
+{
+  "period": "2026-03",
+  "rows": [
+    {
+      "cost_centre": "CC-100",
+      "entries": 6,
+      "net": "2498.82",
+      "tax": "446.19",
+      "gross": "2945.01"
+    },
+    {
+      "cost_centre": "CC-200",
+      "entries": 6,
+      "net": "3339.18",
+      "tax": "612.42",
+      "gross": "3951.60"
+    },
+    {
+      "cost_centre": "CC-310",
+      "entries": 5,
+      "net": "2089.40",
+      "tax": "378.94",
+      "gross": "2468.34"
+    },
+    {
+      "cost_centre": "CC-400",
+      "entries": 6,
+      "net": "1512.27",
+      "tax": "287.34",
+      "gross": "1799.61"
+    }
+  ],
+  "totals": {
+    "entries": 23,
+    "net": "9439.67",
+    "tax": "1724.89",
+    "gross": "11164.56"
+  }
+}

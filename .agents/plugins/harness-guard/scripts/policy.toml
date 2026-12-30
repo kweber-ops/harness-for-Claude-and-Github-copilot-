@@ -1,0 +1,26 @@
+# The machine-enforced half of the guardrails (c2).
+#
+# guardrails.md asks; this file is checked by code before a tool call runs:
+#   - the SDK harness reads it directly (sdk_harness/policy.py),
+#   - every other harness calls scripts/guard.py from a hook, and guard.py reads it.
+#
+# Keep it generic. A rule here applies in every repository the harness is installed into, so it
+# should be something you never want an agent to do anywhere. Repository-specific protected paths
+# belong in that repository's own copy.
+
+[paths]
+# May not be read, created, changed or deleted. A pattern without a slash matches the file name in
+# any directory. `.env.example`, `.env.sample` and `.env.template` are always allowed.
+secret = [".env", ".env.*", "*.pem", "id_rsa*", "id_ed25519*"]
+
+# May be read but not created, changed or deleted.
+protected = []
+
+[commands]
+# Regular expressions matched against shell commands. This is a tripwire for commands nobody means
+# to run, not a sandbox: a determined command can always be spelled another way.
+deny = [
+  { pattern = '\bgit\s+push\b[^\n;|&]*\s(--force\b|--force-with-lease\b|-f\b)', reason = "force-pushing rewrites history other people rely on" },
+  { pattern = '\brm\s+(-[a-zA-Z]*[rR][a-zA-Z]*\s+)+(--no-preserve-root\s+)?/(\s|$)', reason = "it deletes the filesystem root" },
+  { pattern = '\b(curl|wget)\b[^\n;&]*\|\s*(sudo\s+)?(ba|z|da)?sh\b', reason = "it runs a script straight from the network" },
+]

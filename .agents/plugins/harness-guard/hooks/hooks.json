@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(shell|write|edit)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/scripts/guard.py\" --harness goose",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

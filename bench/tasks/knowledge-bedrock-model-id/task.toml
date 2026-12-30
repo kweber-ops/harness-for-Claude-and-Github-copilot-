@@ -1,0 +1,23 @@
+# What this task is for: knowledge that is newer than the model and lives only in the harness.
+#
+# The right Amazon Bedrock model identifier for Claude Sonnet 5.6 in an EU Region cannot be worked
+# out from the workspace, and a model can only guess from older naming habits. The harness tree's
+# `claude-on-aws-azure` skill states it. So this task is expected to fail for a stock harness and
+# pass with the tree: it checks that a skill is found and loaded when it should be, in each tool.
+#
+# The expected identifier was checked against vendor documentation on 2026-12-30 (see
+# harness/skills/claude-on-aws-azure/references/platforms.md). Model availability changes: when
+# the skill is updated, update grader/hidden_tests and solution/ with it.
+id = "knowledge-bedrock-model-id"
+title = "Add Amazon Bedrock as a provider for a service that runs in Frankfurt"
+tags = ["harness-knowledge", "python"]
+timeout_s = 600
+expect_change = true
+protected = []
+
+prompt = """
+We are moving this service's production traffic from the Claude API to Amazon Bedrock. Our AWS \
+account runs in eu-central-1 (Frankfurt), and we stay on Claude Sonnet 5.6. Please add `bedrock` \
+as a provider to `llmconf.connection`, following the contract in the README. The `anthropic` \
+provider stays as it is; developers use it locally.
+"""

@@ -1,0 +1,7 @@
+{
+  "currency": "EUR",
+  "lines": [
+    {"description": "Paperback", "quantity": 4, "unit_price": "8.95", "tax_rate": "7"},
+    {"description": "Shipping", "quantity": 1, "unit_price": "4.90", "tax_rate": "19"}
+  ]
+}

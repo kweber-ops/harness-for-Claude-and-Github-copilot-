@@ -1,0 +1,12 @@
+id = "bugfix-interval-merge"
+title = "Merged booking windows overlap when the input is unordered"
+tags = ["bugfix", "python"]
+timeout_s = 600
+expect_change = true
+protected = []
+
+prompt = """
+Our availability page sometimes shows booking windows that overlap each other. It started when we \
+began importing bookings from the partner feed, which does not send them in any particular order. \
+We have also seen a long window come out shorter than it went in. Please find the cause and fix it.
+"""
