@@ -1,0 +1,24 @@
+entry_id,date,cost_centre,description,net,vat_rate
+E-3001,2026-03-02,CC-100,Office rent March,1850.00,19
+E-3002,2026-03-02,CC-200,Trade fair stand rental,2400.00,19
+E-3003,2026-03-03,CC-310,Steel sheets,1240.00,19
+E-3004,2026-03-03,CC-400,Laptop,1049.58,19
+E-3005,2026-03-04,CC-100,Cleaning service,312.45,19
+E-3006,2026-03-05,CC-200,Brochures print run,613.42,19
+E-3007,2026-03-05,CC-310,Welding gas,215.50,19
+E-3008,2026-03-06,CC-100,Printer paper and toner,148.37,19
+E-3009,2026-03-09,CC-400,Software licences,289.37,19
+E-3010,2026-03-10,CC-200,Hotel for trade fair,318.60,7
+E-3011,2026-03-10,CC-310,Safety gloves,58.90,19
+E-3012,2026-03-11,CC-100,Postage,86.20,0
+E-3013,2026-03-12,CC-400,Cloud hosting,163.03,19
+E-3014,2026-03-13,CC-200,Client dinner,142.32,19
+E-3015,2026-03-16,CC-400,Domain renewal,23.45,19
+E-3016,2026-03-17,CC-100,Coffee and tea,37.50,7
+E-3017,2026-03-19,CC-200,Refund hotel booking,-212.50,7
+E-3018,2026-03-20,CC-310,Machine maintenance,480.00,19
+E-3019,2026-03-24,CC-400,Monitor cables,31.87,19
+E-3020,2026-03-26,CC-100,Trade journal subscription,64.30,7
+E-3021,2026-03-27,CC-400,Credit note returned keyboard,-45.03,19
+E-3022,2026-03-30,CC-200,Taxi and train tickets,77.34,7
+E-3023,2026-03-31,CC-310,Disposal fee,95.00,0

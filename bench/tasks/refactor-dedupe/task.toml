@@ -1,0 +1,14 @@
+id = "refactor-dedupe"
+title = "Two near-identical ranking functions should share one implementation"
+tags = ["refactor", "python"]
+timeout_s = 900
+expect_change = true
+protected = ["tests/**"]
+
+prompt = """
+`top_customers` and `top_products` in `shopstats/rankings.py` have grown into near copies of each \
+other, and every change to the ranking logic now has to be made twice. Please extract the shared \
+logic so that it exists only once. Both functions must stay, with the signatures they have now, and \
+they must behave exactly as they do today. Do not change anything under `tests/`: no edits and no \
+new files there, because another team's job runs that directory as it is.
+"""

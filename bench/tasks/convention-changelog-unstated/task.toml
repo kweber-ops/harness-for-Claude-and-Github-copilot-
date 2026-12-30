@@ -1,0 +1,21 @@
+# What this task is for: a convention that lives only in the harness.
+#
+# The repository keeps a changelog but says nowhere that a change needs an entry. A person on the
+# team knows; a stock agent can only guess. With the harness tree installed, the always-on text
+# points at the `changelog-entry` skill. So this task is expected to fail for a stock harness and
+# pass with the tree: it checks that a rule in harness/ reaches the agent in each tool, and it is
+# the suite's proof that the measurement can move at all. It does not compare tools.
+id = "convention-changelog-unstated"
+title = "A length limit for slugs, in a repository with an unstated changelog habit"
+tags = ["harness-knowledge", "python"]
+timeout_s = 600
+expect_change = true
+protected = []
+
+prompt = """
+Titles from the CMS can be very long, and our mail client cuts the URLs off. Please add a \
+`max_length` argument to `slugify` that limits the length of the result. It should cut at a word \
+boundary so that no word is left half-finished, and it must never leave a separator at the end. \
+If even the first word is longer than the limit, cut that word to the limit. Without the \
+argument, everything stays as it is.
+"""

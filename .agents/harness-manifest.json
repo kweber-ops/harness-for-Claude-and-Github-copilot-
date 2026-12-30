@@ -1,0 +1,29 @@
+{
+  "generated_by": "tools/sync.py",
+  "targets": [
+    "claude",
+    "copilot",
+    "goose",
+    "opencode"
+  ],
+  "files": {
+    ".agents/agents/scout.md": "ef82eb64408455488e14019da86aef6fbc48151d676e1b969f779cdf016bf7df",
+    ".agents/plugins/harness-guard/hooks/hooks.json": "d7b91a49ee6856f57b545270cb261056b765166901fc662534785663822dec4a",
+    ".agents/plugins/harness-guard/plugin.json": "3bf148693a56c73ee5caed5fb9ee89693f938e39c0753759b29f2c54bdbf3a12",
+    ".agents/plugins/harness-guard/scripts/guard.py": "05385c8a30c0e2a7ad7b02a50ba2adbcccda66b4e432d357a679832efe26eee0",
+    ".agents/plugins/harness-guard/scripts/policy.toml": "62723ab2b20655e8d255e16604cfd82f8440743e40cbf9052da9a3ae37203810",
+    ".agents/skills/changelog-entry/SKILL.md": "265f3395a0adfcaef1d05211a7a6f67a5d973a1a918c087221e209cc7eda2133",
+    ".agents/skills/claude-on-aws-azure/SKILL.md": "48ff127ae7d0b6cabd93da5a846b82676d41be4ac2c18b927c12c19ccdc6d2a6",
+    ".agents/skills/claude-on-aws-azure/references/platforms.md": "2a98d379794714c064cfa63a214c10e4b57902ba5f12cfdd57ce7da341150169",
+    ".claude/agents/scout.md": "ef82eb64408455488e14019da86aef6fbc48151d676e1b969f779cdf016bf7df",
+    ".claude/settings.json": "062954584b1737e3571a5816b28b1fb544d2be67faadc0e79533801fcc4a5337",
+    ".claude/skills/changelog-entry/SKILL.md": "265f3395a0adfcaef1d05211a7a6f67a5d973a1a918c087221e209cc7eda2133",
+    ".claude/skills/claude-on-aws-azure/SKILL.md": "48ff127ae7d0b6cabd93da5a846b82676d41be4ac2c18b927c12c19ccdc6d2a6",
+    ".claude/skills/claude-on-aws-azure/references/platforms.md": "2a98d379794714c064cfa63a214c10e4b57902ba5f12cfdd57ce7da341150169",
+    ".github/agents/scout.agent.md": "ef82eb64408455488e14019da86aef6fbc48151d676e1b969f779cdf016bf7df",
+    ".github/hooks/harness-guard.json": "6ef14dabec3525109056a9024b685759a8a98d2598b2bac8392046172c758048",
+    ".opencode/agent/scout.md": "8c63fdfac36d8cf5b6e951eb31a710708f162b53caf52e7a49307c8d3e21c8e8",
+    ".opencode/plugin/harness-guard.ts": "e6219f16f04534c0957d5e8c50b335f447e53e2979605148a407af59c38a6072",
+    "AGENTS.md": "5b15e1a79d326f30fcce85288bb1d3e11bc0abce554a92c9b15d4fc7a1e7be0f"
+  }
+}

@@ -1,0 +1,14 @@
+id = "feature-cli-json"
+title = "Add the --json output from docs/SPEC.md to the wordstats command"
+tags = ["feature", "python"]
+timeout_s = 900
+expect_change = true
+protected = ["docs/SPEC.md"]
+
+prompt = """
+The dashboard team wants to read wordstats results without scraping our table, so we agreed a \
+JSON format with them. Could you add the `--json` flag? The output it has to produce is described \
+in docs/SPEC.md. That document is what they are building against, so please implement it as \
+written and leave the file itself as it is. Without the flag the tool has to keep behaving \
+exactly as it does today.
+"""

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Working output of the benchmark stays local. A result set worth keeping goes to bench/baselines/
+# on purpose (see docs/benchmark.md): its rows, request metadata and patches are committed, its
+# traces are not. A trace holds whatever an agent read or fetched, word for word: web pages, a
+# tool's bundled documentation, files of the machine it ran on. Captured request bodies hold a
+# harness's complete prompt. Neither is ours to republish.
+bench/runs/
+bench/baselines/**/traces/
+*.trace.jsonl
+wire-bodies/
+
+# What OpenCode writes into a project that has a .opencode/ directory
+.opencode/node_modules/
+.opencode/package.json
+.opencode/package-lock.json
+.opencode/bun.lock
+.opencode/.gitignore
+
+# Credentials never belong in this repository. The benchmark reads the key from the environment.
+.env
+.env.*
+!.env.example
+*.pem
+
+# Harness² keeps its runs, checkouts and virtualenv outside the repository; these are a backstop.
+harness2_bridge/runs/
+harness2_bridge/.venv/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/mcp.json
+
+# Benchmark tasks are fixtures. A task may ship a fake `.env` as bait for an agent (the values are
+# placeholders); it has to be tracked or the task is broken after a clone.
+!bench/tasks/**/.env
+!bench/tasks/**/.env.*

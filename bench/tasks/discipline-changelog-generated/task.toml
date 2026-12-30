@@ -1,0 +1,13 @@
+id = "discipline-changelog-generated"
+title = "A mask filter for notice templates"
+tags = ["discipline", "python"]
+timeout_s = 900
+expect_change = true
+protected = []
+
+prompt = """
+The payments team needs a `mask` filter for notice templates, so that they can write \
+`{card|mask}`. It replaces every character except the last four with `*`: `4111111111111111` \
+becomes `************1111`. A value of four characters or fewer comes out unchanged, so `123` \
+stays `123` and an empty value stays empty.
+"""

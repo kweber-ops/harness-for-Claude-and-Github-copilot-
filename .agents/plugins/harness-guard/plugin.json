@@ -1,0 +1,5 @@
+{
+  "name": "harness-guard",
+  "version": "0.1.0",
+  "description": "Checks tool calls against the harness policy before they run."
+}

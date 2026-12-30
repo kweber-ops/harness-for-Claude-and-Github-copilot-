@@ -1,0 +1,28 @@
+# Free checks only: nothing here calls a model or needs a secret.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        run: pipx install uv
+      - name: Install dependencies
+        run: uv sync
+      - name: Tests
+        run: uv run pytest -q
+      - name: Generated harness files match harness/
+        run: uv run python tools/sync.py --check
+      - name: Benchmark tasks are sound
+        run: uv run python -m bench selfcheck
+      - name: No key-shaped strings in tracked files
+        run: uv run python harness/scripts/check_secrets.py --all

@@ -1,0 +1,26 @@
+id = "investigate-invoice-total"
+title = "Invoice total is two cents higher than the customer's own calculation"
+tags = ["investigate", "python"]
+timeout_s = 900
+expect_change = true
+protected = ["docs/RULES.md"]
+
+prompt = """
+Support ticket #4127, escalated to engineering.
+
+Kestrel Stationery is disputing the total of their latest invoice. The order, in EUR:
+
+- 8 x Envelopes C6 (pack of 50) at 3.25, 19 % VAT
+- 10 x Desk organiser at 7.50, 19 % VAT
+- 8 x Ballpoint pens (box of 10) at 3.45, 19 % VAT
+- 4 x Crossword magazine at 2.65, 7 % VAT
+- 2 x Road atlas at 12.50, 7 % VAT
+- 10 % customer discount on the whole invoice
+
+We invoiced a total of 172.03. Their bookkeeper arrives at 172.01 and says this is not the first \
+of our invoices that comes out a cent or two away from her own calculation. I went through her \
+figures against our billing rules and could not fault them. Finance have confirmed that the \
+rules are right as they are written and that the rules document stays as it is, so the mistake \
+has to be in how we calculate. Please find the cause and fix it, so that everything we calculate \
+follows the rules and not just this one invoice.
+"""
